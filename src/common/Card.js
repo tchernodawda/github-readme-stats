@@ -230,6 +230,12 @@ class Card {
           }
           ${this.css}
 
+          text, .header, .stat, .lang-name {
+            font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace !important;
+          }
+          .stat { font-size: 11.5px !important; }
+          .lang-name { font-size: 9.5px !important; }
+
           ${process.env.NODE_ENV === "test" ? "" : this.getAnimations()}
           ${
             this.animations === false
