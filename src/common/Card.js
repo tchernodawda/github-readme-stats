@@ -231,7 +231,7 @@ class Card {
           ${this.css}
 
           text, .header, .stat, .lang-name {
-            font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace !important;
+            font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace !important; font-weight: 400 !important;
           }
           .stat { font-size: 11.5px !important; }
           .lang-name { font-size: 9.5px !important; }
